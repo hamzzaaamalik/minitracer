@@ -1,0 +1,23 @@
+{
+  "alert_id": "alert-2024-001",
+  "alert_type": "error_rate_spike",
+  "title": "5xx error rate above threshold in payment-api",
+  "service": "payment-api",
+  "environment": "prod",
+  "severity": "sev1",
+  "timestamp": "2024-01-15T14:23:00Z",
+  "window": {
+    "start": "2024-01-15T14:00:00Z",
+    "end": "2024-01-15T14:30:00Z"
+  },
+  "tags": {
+    "team": "payments",
+    "region": "us-west-2",
+    "cluster": "prod-main"
+  },
+  "metrics": {
+    "error_rate": 0.45,
+    "baseline_error_rate": 0.01,
+    "threshold": 0.05
+  }
+}

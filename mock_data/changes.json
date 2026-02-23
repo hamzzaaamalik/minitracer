@@ -1,0 +1,26 @@
+[
+  {
+    "change_id": "change-001",
+    "change_type": "config",
+    "service": "payment-api",
+    "timestamp": "2024-01-15T14:10:00Z",
+    "description": "Increased database connection pool from 5 to 10",
+    "diff": {"before": 5, "after": 10, "parameter": "db_pool_size"}
+  },
+  {
+    "change_id": "change-002",
+    "change_type": "schema",
+    "service": "etl-pipeline",
+    "timestamp": "2024-01-15T09:00:00Z",
+    "description": "Added updated_at column to transactions table",
+    "diff": {"table": "transactions", "column": "updated_at", "type": "timestamp"}
+  },
+  {
+    "change_id": "change-003",
+    "change_type": "feature_flag",
+    "service": "user-service",
+    "timestamp": "2024-01-15T15:45:00Z",
+    "description": "Enabled new caching layer",
+    "diff": {"flag": "use_redis_cache", "before": false, "after": true}
+  }
+]

@@ -1,0 +1,10 @@
+{"timestamp": "2024-01-15T14:20:00Z", "level": "ERROR", "message": "HTTP 500: Database connection timeout", "service": "payment-api", "trace_id": "trace-001", "metadata": {"endpoint": "/api/payments", "duration_ms": 5000}}
+{"timestamp": "2024-01-15T14:21:00Z", "level": "ERROR", "message": "HTTP 500: Database connection timeout", "service": "payment-api", "trace_id": "trace-002", "metadata": {"endpoint": "/api/payments", "duration_ms": 5100}}
+{"timestamp": "2024-01-15T14:22:00Z", "level": "ERROR", "message": "Connection pool exhausted", "service": "payment-api", "trace_id": "trace-003", "metadata": {"pool_size": 10, "active_connections": 10}}
+{"timestamp": "2024-01-15T14:23:00Z", "level": "ERROR", "message": "HTTP 500: Database connection timeout", "service": "payment-api", "trace_id": "trace-004", "metadata": {"endpoint": "/api/refunds", "duration_ms": 5200}}
+{"timestamp": "2024-01-15T14:15:00Z", "level": "INFO", "message": "Deployment started", "service": "payment-api", "trace_id": "deploy-001", "metadata": {"version": "v2.3.1"}}
+{"timestamp": "2024-01-15T14:18:00Z", "level": "INFO", "message": "Deployment completed", "service": "payment-api", "trace_id": "deploy-001", "metadata": {"version": "v2.3.1", "status": "success"}}
+{"timestamp": "2024-01-15T10:00:00Z", "level": "ERROR", "message": "Schema validation failed: missing column updated_at", "service": "etl-pipeline", "trace_id": "etl-run-001", "metadata": {"table": "transactions", "row_count": 0}}
+{"timestamp": "2024-01-15T10:01:00Z", "level": "ERROR", "message": "Pipeline failed", "service": "etl-pipeline", "trace_id": "etl-run-001", "metadata": {"stage": "load", "error": "column_mismatch"}}
+{"timestamp": "2024-01-15T16:45:00Z", "level": "WARN", "message": "High p95 latency detected", "service": "api-gateway", "trace_id": "trace-101", "metadata": {"p95_ms": 850, "threshold_ms": 400}}
+{"timestamp": "2024-01-15T16:46:00Z", "level": "WARN", "message": "Dependency timeout", "service": "api-gateway", "trace_id": "trace-102", "metadata": {"dependency": "user-service", "timeout_ms": 3000}}

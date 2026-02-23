@@ -1,0 +1,35 @@
+{
+  "payment-api.error_rate": {
+    "aggregation": "avg",
+    "data_points": [
+      {"timestamp": "2024-01-15T14:00:00Z", "value": 0.01, "tags": {"environment": "prod"}},
+      {"timestamp": "2024-01-15T14:10:00Z", "value": 0.02, "tags": {"environment": "prod"}},
+      {"timestamp": "2024-01-15T14:20:00Z", "value": 0.45, "tags": {"environment": "prod"}},
+      {"timestamp": "2024-01-15T14:30:00Z", "value": 0.38, "tags": {"environment": "prod"}}
+    ]
+  },
+  "payment-api.latency_p95": {
+    "aggregation": "p95",
+    "data_points": [
+      {"timestamp": "2024-01-15T14:00:00Z", "value": 120, "tags": {"environment": "prod"}},
+      {"timestamp": "2024-01-15T14:10:00Z", "value": 135, "tags": {"environment": "prod"}},
+      {"timestamp": "2024-01-15T14:20:00Z", "value": 2800, "tags": {"environment": "prod"}},
+      {"timestamp": "2024-01-15T14:30:00Z", "value": 2500, "tags": {"environment": "prod"}}
+    ]
+  },
+  "etl-pipeline.row_count": {
+    "aggregation": "sum",
+    "data_points": [
+      {"timestamp": "2024-01-15T09:00:00Z", "value": 150000, "tags": {"table": "transactions"}},
+      {"timestamp": "2024-01-15T10:00:00Z", "value": 0, "tags": {"table": "transactions"}}
+    ]
+  },
+  "api-gateway.latency_p95": {
+    "aggregation": "p95",
+    "data_points": [
+      {"timestamp": "2024-01-15T16:30:00Z", "value": 350, "tags": {"environment": "prod"}},
+      {"timestamp": "2024-01-15T16:45:00Z", "value": 850, "tags": {"environment": "prod"}},
+      {"timestamp": "2024-01-15T17:00:00Z", "value": 920, "tags": {"environment": "prod"}}
+    ]
+  }
+}

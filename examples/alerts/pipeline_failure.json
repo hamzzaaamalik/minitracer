@@ -1,0 +1,23 @@
+{
+  "alert_id": "alert-2024-002",
+  "alert_type": "pipeline_failure",
+  "title": "ETL pipeline failed: schema mismatch in transactions table",
+  "service": "etl-pipeline",
+  "environment": "prod",
+  "severity": "sev2",
+  "timestamp": "2024-01-15T10:01:00Z",
+  "window": {
+    "start": "2024-01-15T09:30:00Z",
+    "end": "2024-01-15T10:30:00Z"
+  },
+  "tags": {
+    "team": "data",
+    "pipeline": "daily-transactions",
+    "table": "transactions"
+  },
+  "metrics": {
+    "expected_row_count": 150000,
+    "actual_row_count": 0,
+    "error": "column_mismatch"
+  }
+}

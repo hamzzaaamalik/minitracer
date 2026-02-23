@@ -1,0 +1,32 @@
+[
+  {
+    "deploy_id": "deploy-2024-001",
+    "service": "payment-api",
+    "version": "v2.3.1",
+    "environment": "prod",
+    "timestamp": "2024-01-15T14:15:00Z",
+    "deployer": "ci-bot",
+    "status": "success",
+    "metadata": {"commit_sha": "abc123", "pr_number": 456}
+  },
+  {
+    "deploy_id": "deploy-2024-002",
+    "service": "etl-pipeline",
+    "version": "v1.5.2",
+    "environment": "prod",
+    "timestamp": "2024-01-15T09:30:00Z",
+    "deployer": "data-team",
+    "status": "success",
+    "metadata": {"schema_version": "2.0"}
+  },
+  {
+    "deploy_id": "deploy-2024-003",
+    "service": "user-service",
+    "version": "v3.1.0",
+    "environment": "prod",
+    "timestamp": "2024-01-15T16:00:00Z",
+    "deployer": "ci-bot",
+    "status": "success",
+    "metadata": {"commit_sha": "def456"}
+  }
+]

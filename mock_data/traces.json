@@ -1,0 +1,33 @@
+{
+  "payment-api": [
+    {
+      "trace_id": "trace-001",
+      "timestamp": "2024-01-15T14:20:00Z",
+      "duration_ms": 5000,
+      "spans": [
+        {"name": "http_request", "duration_ms": 5000},
+        {"name": "db_query", "duration_ms": 4950, "error": "timeout"}
+      ]
+    },
+    {
+      "trace_id": "trace-002",
+      "timestamp": "2024-01-15T14:21:00Z",
+      "duration_ms": 5100,
+      "spans": [
+        {"name": "http_request", "duration_ms": 5100},
+        {"name": "db_query", "duration_ms": 5050, "error": "timeout"}
+      ]
+    }
+  ],
+  "api-gateway": [
+    {
+      "trace_id": "trace-101",
+      "timestamp": "2024-01-15T16:45:00Z",
+      "duration_ms": 3200,
+      "spans": [
+        {"name": "http_request", "duration_ms": 3200},
+        {"name": "user_service_call", "duration_ms": 3000, "error": "timeout"}
+      ]
+    }
+  ]
+}

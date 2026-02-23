@@ -1,0 +1,22 @@
+[
+  {
+    "service": "payment-api",
+    "depends_on": ["database-primary", "cache-redis", "user-service"],
+    "dependency_type": "sync"
+  },
+  {
+    "service": "api-gateway",
+    "depends_on": ["user-service", "payment-api", "inventory-service"],
+    "dependency_type": "sync"
+  },
+  {
+    "service": "etl-pipeline",
+    "depends_on": ["database-primary", "data-warehouse"],
+    "dependency_type": "data"
+  },
+  {
+    "service": "user-service",
+    "depends_on": ["database-primary"],
+    "dependency_type": "sync"
+  }
+]

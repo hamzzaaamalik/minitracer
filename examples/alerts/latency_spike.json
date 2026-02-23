@@ -1,0 +1,22 @@
+{
+  "alert_id": "alert-2024-003",
+  "alert_type": "latency_spike",
+  "title": "API Gateway p95 latency doubled",
+  "service": "api-gateway",
+  "environment": "prod",
+  "severity": "sev2",
+  "timestamp": "2024-01-15T16:45:00Z",
+  "window": {
+    "start": "2024-01-15T16:30:00Z",
+    "end": "2024-01-15T17:00:00Z"
+  },
+  "tags": {
+    "team": "platform",
+    "region": "us-east-1"
+  },
+  "metrics": {
+    "p95_latency_ms": 850,
+    "baseline_p95_ms": 350,
+    "threshold_ms": 400
+  }
+}
